@@ -1,3 +1,14 @@
+"""
+Employee Management
+
+Models an employee with a name, level and salary, using
+properties to validate every change.
+
+Rules:
+    - Levels: trainee, junior, mid-level, senior
+    - Level can only move up
+    - Salary can't be below the level's base salary
+"""
 class Employee:
     _base_salaries = {
         'trainee': 1000,
