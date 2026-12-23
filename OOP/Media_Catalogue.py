@@ -1,3 +1,16 @@
+"""
+Media Catalogue
+
+Stores and displays a collection of movies and TV series
+using object-oriented programming.
+
+Classes:
+    Movie         - a film with title, year, director and duration
+    TVSeries      - a Movie subclass that adds seasons and episodes
+    MediaCatalogue - holds all items and prints them by type
+    MediaError    - raised when an invalid item is added
+"""
+
 class MediaError(Exception):
     """Custom exception for media-related errors."""
     
